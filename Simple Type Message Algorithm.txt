@@ -1,0 +1,51 @@
+
+// 1. Type Alias for a simple object
+type Point = {
+    x: number;
+    y: number;
+};
+
+// 2. Interface for a more complex object
+interface Person {
+    name: string;
+    age: number;
+    isStudent?: boolean; // Optional property
+}
+
+// Function to calculate distance between two points
+function calculateDistance(p1: Point, p2: Point): number {
+    const dx = p2.x - p1.x;
+    const dy = p2.y - p1.y;
+    return Math.sqrt(dx * dx + dy * dy);
+}
+
+// Function to greet a person
+function greet(person: Person): string {
+    return `Hello, ${person.name}! You are ${person.age} years old.`;
+}
+
+// Variable declarations using type and interface
+const pointA: Point = { x: 0, y: 0 };
+const pointB: Point = { x: 3, y: 4 };
+
+const user: Person = { name: "Alice", age: 25 };
+
+// Algorithm usage
+console.log("Distance between points:", calculateDistance(pointA, pointB));
+console.log(greet(user));
+Explanation
+Type Alias (type)
+
+Point defines a structure for coordinates.
+Used for simple, reusable shapes of data.
+Interface (interface)
+
+Person defines a structure for a person object.
+Supports optional properties (isStudent?).
+Algorithm
+
+calculateDistance uses the Pythagorean theorem to compute distance between two points.
+greet generates a greeting message.
+Variable Declarations
+
+const pointA: Point and const user: Person show how to declare variables with explicit types.
